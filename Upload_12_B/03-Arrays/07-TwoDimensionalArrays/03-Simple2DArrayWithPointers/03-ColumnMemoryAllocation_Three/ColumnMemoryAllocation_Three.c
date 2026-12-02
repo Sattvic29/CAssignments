@@ -27,7 +27,7 @@ int main(void)
 
 	for (i = 0; i < 5; i++)
 	{
-		for (j = 0; j = (NUM_COLUMNS - i); j++)
+		for (j = 0; j < (NUM_COLUMNS - i); j++)
 		{
 			iArray[i][j] = (i * 1) + (j * 1);
 		}
@@ -54,3 +54,4 @@ int main(void)
 
 	return(0);
 }
+
